@@ -1,3 +1,5 @@
 Tasks:
 - Make global theme application
 - Change opencode from docker to podman
+- Create initialization script
+- Unify both scripts (base and system). Make them autocompleted

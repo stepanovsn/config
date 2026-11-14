@@ -1,0 +1,52 @@
+---------------------------
+-- Regular awesome theme --
+---------------------------
+
+local theme_assets = require("beautiful.theme_assets")
+local xresources = require("beautiful.xresources")
+local dpi = xresources.apply_dpi
+
+local awful = require("awful")
+local themes_path = awful.util.get_configuration_dir() .. "/themes/"
+
+local theme = {}
+
+-- Main default settings
+theme.font          = "Roboto 12"
+theme.bg_normal     = "CLR_BG_2"
+theme.fg_normal     = "CLR_FG_2"
+
+--theme.useless_gap   = dpi(6)
+theme.border_width  = dpi(1)
+theme.border_normal = "CLR_NVIM_FOLD_BG"
+theme.border_focus  = "CLR_AWESOME_BORDER_FOCUS"
+
+-- Wibar settings
+theme.wibar_bg     = "CLR_NVIM_REPLACE_BG_1"
+
+-- Taglist settings
+theme.taglist_fg_focus = "CLR_FG_3"
+theme.taglist_bg_focus = "CLR_NVIM_REPLACE_BG_0"
+
+-- Tasklist settings
+theme.tasklist_fg_focus = "CLR_FG_3"
+theme.tasklist_bg_focus = "CLR_NVIM_REPLACE_BG_0"
+theme.tasklist_fg_normal = "CLR_FG_0"
+theme.tasklist_bg_normal = "#00000000"
+theme.tasklist_fg_minimize = "CLR_AWESOME_TASKLIST_MINIMIZE_FG"
+theme.tasklist_bg_minimize = "#00000000"
+
+-- Menu settings
+theme.menu_font = "Roboto 14"
+theme.menu_height = dpi(28)
+theme.menu_width = dpi(700)
+theme.menu_bg_focus = "CLR_NVIM_FOLD_BG"
+theme.menu_fg_focus = "CLR_FG_2"
+theme.menu_bg_normal = "CLR_BG_3"
+theme.menu_fg_normal = "CLR_FG_0"
+
+-- Icons
+theme.layout_fairv = themes_path .. "icons/pure/layout/fairv.png"
+theme.layout_max = themes_path .. "icons/pure/layout/max.png"
+
+return theme

@@ -1,0 +1,35 @@
+*customization:	-color
+
+xterm*termName: xterm-256color
+xterm*faceName: RobotoMono
+xterm*faceSize: 12
+xterm*font: fixed
+xterm*boldFont: fixed
+xterm*allowBoldFonts: false
+XTerm*boldMode: false
+xterm*renderfont: true
+xterm*cursorColor: CLR_XTERM_CURSOR_in_TMUX
+xterm*background: CLR_BG_2_in_TMUX
+xterm*foreground: CLR_FG_1_in_TMUX
+xterm*color0: CLR_TERMCOLOR_0_in_TMUX
+xterm*color1: CLR_TERMCOLOR_1_in_TMUX
+xterm*color2: CLR_TERMCOLOR_2_in_TMUX
+xterm*color3: CLR_TERMCOLOR_3_in_TMUX
+xterm*color4: CLR_TERMCOLOR_4_in_TMUX
+xterm*color5: CLR_TERMCOLOR_5_in_TMUX
+xterm*color6: CLR_TERMCOLOR_6_in_TMUX
+xterm*color7: CLR_TERMCOLOR_7_in_TMUX
+xterm*color8: CLR_TERMCOLOR_8_in_TMUX
+xterm*color9: CLR_TERMCOLOR_9_in_TMUX
+xterm*color10: CLR_TERMCOLOR_10_in_TMUX
+xterm*color11: CLR_TERMCOLOR_11_in_TMUX
+xterm*color12: CLR_TERMCOLOR_12_in_TMUX
+xterm*color13: CLR_TERMCOLOR_13_in_TMUX
+xterm*color14: CLR_TERMCOLOR_14_in_TMUX
+xterm*color15: CLR_TERMCOLOR_15_in_TMUX
+xterm*metaSendsEscape: true
+
+Xft.antialias:	1
+Xft.hintstyle:	hintlight
+Xft.rgba:	none
+Xft.dpi:	96

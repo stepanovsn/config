@@ -19,32 +19,32 @@ _G.color = {
     mode = {
         normal = {
             mode = { fg = '#a0a6b0', bg = '#121212', },
-            main = { fg = '#c1c3c9', bg = '#272929', },
-            line = { fg = '#a0a6b0', bg = '#272929', },
+            main = { fg = '#c1c3c9', bg = '#272729', },
+            line = { fg = '#a0a6b0', bg = '#272729', },
             count = { fg = '#ced4de', bg = '#121212', },
             file_glob = { fg = '#000000', bg = '#7f6eff', },
-            inactive = { fg = '#c1c3c9', bg = '#272929', },
+            inactive = { fg = '#c1c3c9', bg = '#272729', },
         },
         insert = {
             mode = { fg = '#eceff4', bg = '#254569', },
             main = { fg = '#eceff4', bg = '#406c9c', },
             line = { fg = '#eceff4', bg = '#406c9c', },
             count = { fg = '#eceff4', bg = '#254569', },
-            inactive = { fg = '#c1c3c9', bg = '#272929', },
+            inactive = { fg = '#c1c3c9', bg = '#272729', },
         },
         visual = {
             mode = { fg = '#eceff4', bg = '#1d632e', },
             main = { fg = '#eceff4', bg = '#317542', },
             line = { fg = '#eceff4', bg = '#317542', },
             count = { fg = '#eceff4', bg = '#1d632e', },
-            inactive = { fg = '#c1c3c9', bg = '#272929', },
+            inactive = { fg = '#c1c3c9', bg = '#272729', },
         },
         replace = {
             mode = { fg = '#eceff4', bg = '#85292b', },
             main = { fg = '#eceff4', bg = '#a3393b', },
             line = { fg = '#eceff4', bg = '#a3393b', },
             count = { fg = '#eceff4', bg = '#85292b', },
-            inactive = { fg = '#c1c3c9', bg = '#272929', },
+            inactive = { fg = '#c1c3c9', bg = '#272729', },
         },
     },
     code = {

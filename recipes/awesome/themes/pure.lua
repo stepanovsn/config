@@ -22,7 +22,7 @@ theme.border_normal = "#40444a"
 theme.border_focus  = "#516d99"
 
 -- Wibar settings
-theme.wibar_bg     = "#272929"
+theme.wibar_bg     = "#272729"
 
 -- Taglist settings
 theme.taglist_fg_focus = "#ced4de"
@@ -42,7 +42,7 @@ theme.menu_height = dpi(28)
 theme.menu_width = dpi(700)
 theme.menu_bg_focus = "#40444a"
 theme.menu_fg_focus = "#ced4de"
-theme.menu_bg_normal = "#272929"
+theme.menu_bg_normal = "#272729"
 theme.menu_fg_normal = "#a0a6b0"
 
 -- Icons

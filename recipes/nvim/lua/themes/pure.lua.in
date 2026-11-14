@@ -1,0 +1,98 @@
+-- Color scheme
+_G.color = {
+    common = {
+        normal ={ fg = 'CLR_FG_1', bg = 'CLR_BG_2', },
+        interface = { bg = 'CLR_BG_3', fg = 'CLR_FG_A', },
+        dark = 'CLR_BG_0',
+    },
+    whitespace = { normal = 'CLR_BG_4', extra = 'CLR_NVIM_EXTRA_WHITESPACE_FG', },
+    visual_select = { bg = 'CLR_BG_4' },
+    inactive_tab = { fg = 'CLR_FG_0' },
+    diff_text = { bg = 'CLR_NVIM_DIFF_BG' },
+    color_column = { bg = 'CLR_BG_1' },
+    fold = { fg = 'CLR_NVIM_FOLD_FG', bg = 'CLR_NVIM_FOLD_BG', },
+    search = {
+        current_match = { fg = 'CLR_NVIM_SEARCH_CURRENT_FG', bg = 'CLR_NVIM_SEARCH_CURRENT_BG', },
+        other_match = { fg = 'CLR_NVIM_SEARCH_OTHER_FG', bg = 'CLR_NVIM_SEARCH_OTHER_BG', },
+        incremental = { fg = 'CLR_NVIM_SEARCH_INCREMENTAL_FG', bg = 'CLR_NVIM_SEARCH_INCREMENTAL_BG', },
+    },
+    mode = {
+        normal = {
+            mode = { fg = 'CLR_FG_0', bg = 'CLR_BG_0', },
+            main = { fg = 'CLR_FG_1', bg = 'CLR_BG_3', },
+            line = { fg = 'CLR_FG_0', bg = 'CLR_BG_3', },
+            count = { fg = 'CLR_FG_2', bg = 'CLR_BG_0', },
+            file_glob = { fg = 'CLR_FG_4', bg = 'CLR_NVIM_FILEGLOB_BG', },
+            inactive = { fg = 'CLR_FG_1', bg = 'CLR_BG_3', },
+        },
+        insert = {
+            mode = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_INSERT_BG_0', },
+            main = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_INSERT_BG_1', },
+            line = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_INSERT_BG_1', },
+            count = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_INSERT_BG_0', },
+            inactive = { fg = 'CLR_FG_1', bg = 'CLR_BG_3', },
+        },
+        visual = {
+            mode = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_VISUAL_BG_0', },
+            main = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_VISUAL_BG_1', },
+            line = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_VISUAL_BG_1', },
+            count = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_VISUAL_BG_0', },
+            inactive = { fg = 'CLR_FG_1', bg = 'CLR_BG_3', },
+        },
+        replace = {
+            mode = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_REPLACE_BG_0', },
+            main = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_REPLACE_BG_1', },
+            line = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_REPLACE_BG_1', },
+            count = { fg = 'CLR_FG_3', bg = 'CLR_NVIM_REPLACE_BG_0', },
+            inactive = { fg = 'CLR_FG_1', bg = 'CLR_BG_3', },
+        },
+    },
+    code = {
+        comment = 'CLR_CODE_COMMENT_FG',
+        define = 'CLR_CODE_DEFINE_FG',
+        statement = 'CLR_CODE_STATEMENT_FG', -- type, etc
+        string = 'CLR_CODE_STRING_FG',
+        character = 'CLR_CODE_CHARATER_FG',
+        number = 'CLR_CODE_NUMBER_FG',
+        identifier = 'CLR_CODE_IDENTIFIER_FG',
+        func = 'CLR_CODE_FUNC_FG',
+        special = 'CLR_CODE_SPECIAL_FG',
+        error = { fg = 'CLR_CODE_ERROR_FG', bg = 'CLR_CODE_ERROR_BG', },
+    },
+    bnote = {
+        header = 'CLR_BNOTE_HEADER_FG',
+        subheader = 'CLR_CODE_NUMBER_FG',
+        code = 'CLR_BNOTE_CODE_FG',
+        tag = 'CLR_BNOTE_TAG_FG',
+    },
+    rnote = {
+        alert = 'CLR_RNOTE_ALERT_FG',
+        document = 'CLR_CODE_IDENTIFIER_FG',
+        chapter = 'CLR_RNOTE_CHAPTER_FG',
+        section = 'CLR_CODE_STRING_FG',
+        subsection = 'CLR_CODE_FUNC_FG',
+        styled = 'CLR_CODE_STATEMENT_FG',
+        special = 'CLR_RNOTE_SPECIAL_FG',
+        service = 'CLR_FG_A',
+    },
+}
+
+-- 16 colors
+if vim.fn.has('termguicolors') == 1 and vim.opt.termguicolors:get() then
+    vim.g.terminal_color_0 = 'CLR_TERMCOLOR_0'
+    vim.g.terminal_color_1 = 'CLR_TERMCOLOR_1'
+    vim.g.terminal_color_2 = 'CLR_TERMCOLOR_2'
+    vim.g.terminal_color_3 = 'CLR_TERMCOLOR_3'
+    vim.g.terminal_color_4 = 'CLR_TERMCOLOR_4'
+    vim.g.terminal_color_5 = 'CLR_TERMCOLOR_5'
+    vim.g.terminal_color_6 = 'CLR_TERMCOLOR_6'
+    vim.g.terminal_color_7 = 'CLR_TERMCOLOR_7'
+    vim.g.terminal_color_8 = 'CLR_TERMCOLOR_8'
+    vim.g.terminal_color_9 = 'CLR_TERMCOLOR_9'
+    vim.g.terminal_color_10 = 'CLR_TERMCOLOR_10'
+    vim.g.terminal_color_11 = 'CLR_TERMCOLOR_11'
+    vim.g.terminal_color_12 = 'CLR_TERMCOLOR_12'
+    vim.g.terminal_color_13 = 'CLR_TERMCOLOR_13'
+    vim.g.terminal_color_14 = 'CLR_TERMCOLOR_14'
+    vim.g.terminal_color_15 = 'CLR_TERMCOLOR_15'
+end

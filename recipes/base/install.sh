@@ -46,6 +46,7 @@ install_base() {
         packages+=(
             "base-devel"
             "docker"
+            "docker-buildx"
             "gtest"
             "libheif"
             "openssh"

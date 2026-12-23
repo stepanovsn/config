@@ -1,0 +1,14 @@
+[Unit]
+Description=Atlassian MCP Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/home/sstepanov/mcp/atlassian/atlassian.env
+ExecStart=/home/sstepanov/mcp/atlassian/python-env/bin/mcp-atlassian --transport streamable-http --port 60001
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

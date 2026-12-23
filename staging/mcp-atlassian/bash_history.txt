@@ -1,0 +1,35 @@
+1164  cd mcp/atlassian/
+ 1214  cd mcp/atlassian/
+ 1343  sudo apt install mcp-atlassian
+ 1348  mkdir -p ~/mcp/atlassian
+ 1353  python3 -m venv ~/mcp-atlassian-env
+ 1354  ~/mcp-atlassian-env/bin/pip install mcp-atlassian
+ 1357  ~/mcp-atlassian-env/bin/pip install mcp-atlassian
+ 1360  ./python-env/bin/pip install mcp-atlassian
+ 1362  rm -rf ~/mcp-atlassian-env/
+ 1372  nvim ~/.config/systemd/user/mcp-atlassian.service
+ 1374  systemctl --user enable --now mcp-atlassian.service
+ 1375  systemctl --user status mcp-atlassian.service
+ 1376  nvim ~/.config/systemd/user/mcp-atlassian.service
+ 1378  systemctl --user enable --now mcp-atlassian.service
+ 1379  cat ~/.config/systemd/user/mcp-atlassian.service
+ 1380  cat /home/sstepanov/mcp/atlassian/python-env/bin/mcp-atlassian
+ 1381  cat ~/.config/systemd/user/mcp-atlassian.service
+ 1382  nvim ~/.config/systemd/user/mcp-atlassian.service
+ 1384  systemctl --user enable --now mcp-atlassian.service
+ 1385  systemctl --user status mcp-atlassian.service
+ 1387  systemctl --user restart --now mcp-atlassian.service
+ 1389  nvim ~/.config/systemd/user/mcp-atlassian.service
+ 1391  systemctl --user restart --now mcp-atlassian.service
+ 1392  systemctl --user status mcp-atlassian.service
+ 1395  systemctl --user restart --now mcp-atlassian.service
+ 1396  systemctl --user status mcp-atlassian.service
+ 1399  systemctl --user restart --now mcp-atlassian.service
+ 1400  systemctl --user status mcp-atlassian.service
+ 1403  systemctl --user restart --now mcp-atlassian.service
+ 1405  cat ~/.config/systemd/user/mcp-atlassian.service
+ 1406  cp ~/.config/systemd/user/mcp-atlassian.service ~/.config/regconfig/
+ 1411  nvim atlassian.env 
+ 1695  nvim mcp-atlassian.service 
+ 1810  cd atlassian/
+ 1814  systemctl --user status mcp-atlassian.service

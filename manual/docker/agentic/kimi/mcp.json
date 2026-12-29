@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "atlassian": {
+      "url": "http://localhost:60001/mcp",
+      "startupTimeoutMs": 30000,
+      "toolTimeoutMs": 60000
+    }
+  }
+}
+

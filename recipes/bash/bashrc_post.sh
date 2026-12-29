@@ -242,6 +242,72 @@ r.gpg_decrypt() {
     rm "${output}"
 }
 
+r.docker_agentic_attach() {
+    if ! command -v docker &> /dev/null; then
+        printf "${cRed}docker is not installed${cNone}\n"
+        return
+    fi
+
+    if ! docker info &> /dev/null; then
+        printf "${cRed}docker daemon is not running${cNone}\n"
+        return
+    fi
+
+    local CONTAINER_NAME="agentic-session"
+    local IMAGE_NAME="agentic"
+
+    if [ ! "$(docker ps -aq -f name=^/${CONTAINER_NAME}$)" ]; then
+        if ! docker image inspect "$IMAGE_NAME" &> /dev/null; then
+            echo "docker image '$IMAGE_NAME' does not exist locally"
+            return
+        fi
+
+        docker run \
+            --rm \
+            -dit \
+            --init \
+            --network host \
+            --pids-limit=512 \
+            --cap-drop=ALL \
+            --security-opt=no-new-privileges \
+            --name "${CONTAINER_NAME}" \
+            --detach-keys="ctrl-^" \
+            -u "${IMAGE_NAME}" \
+            -v /home/${USER}/.config/opencode:/home/agentic/.config/opencode:rw \
+            -v /home/${USER}/.config/opencode/share:/home/agentic/.local/share/opencode:rw \
+            -v /home/${USER}/.config/regconfig/recipes/opencode/opencode.json:/home/${USER}/.config/regconfig/recipes/opencode/opencode.json:rw \
+            -v /home/${USER}/.kimi-code:/home/agentic/.kimi-code:rw \
+	    -v /home/${USER}/dev:/home/${USER}/dev:rw \
+	    -w /home/${USER}/dev \
+            "${IMAGE_NAME}" \
+            /bin/sh -c 'trap "exit 0" TERM INT; while true; do sleep 86400 & wait $!; done'
+    fi
+
+    docker exec -it -u "${IMAGE_NAME}" "${CONTAINER_NAME}" /bin/bash
+}
+
+r.docker_agentic_stop() {
+    if ! command -v docker &> /dev/null; then
+        printf "${cRed}docker is not installed${cNone}\n"
+        return
+    fi
+
+    if ! docker info &> /dev/null; then
+        printf "${cRed}docker daemon is not running${cNone}\n"
+        return
+    fi
+
+    local CONTAINER_NAME="agentic-session"
+
+    if [ -z "$(docker ps -q -f name=^/${CONTAINER_NAME}$)" ]; then
+        echo "container '$CONTAINER_NAME' is not currently running"
+        return
+    fi
+
+    docker stop "$CONTAINER_NAME"
+    echo "container '$CONTAINER_NAME' stopped"
+}
+
 r.git_activity() {
     commitCountLine="   commit  |  "
     addedLine="    added  |  "
